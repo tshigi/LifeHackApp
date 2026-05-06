@@ -49,7 +49,7 @@ Testing:
 
 I tested the app using the emulator in android studio. I checked that all buttons work properly and that the score updates correctly.Navigation between screeens was also tested 
 Challanges:
-I had a few problems while doinhg the assignment where some IDs were not matching between XML and Kotlin andlo also moving between activities was confusing at first ,I checked my code carefully and updtae my mistakes 
+I had a few problems while doing the assignment where some IDs were not matching between XML and Kotlin andlo also moving between activities was confusing at first ,I checked my code carefully and updtae my mistakes 
 Coclusion:
 
 Overall, i was able to complete the app and meet the requirement. The app works as expected and allow user to answer question and get feedback.This assigment helped me understand adroid development better.
