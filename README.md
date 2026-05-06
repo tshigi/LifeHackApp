@@ -32,6 +32,8 @@ QuizActivity:Manages question and answer
 ScoreActivity:Dispalys results
 QuestionActivity:SHows cirrect answer
 question class:Stores question data
+The following link contains a link of my app working:
+https://youtube.com/shorts/vE4XRufxqOI?si=6HB5IxXt9rS3R9EX
 Testing:
 
 I tested the app using the emulator in android studio. I checked that all buttons work properly and that the score updates correctly.Navigation between screeens was also tested 
