@@ -1,4 +1,4 @@
-<img width="720" height="1600" alt="205174" src="https://github.com/user-attachments/assets/baa9d9d1-4523-4345-b926-e4dd667f4324" />
+
 
 
 
@@ -15,7 +15,10 @@ Features:
 displays a welcome message and brief description 
 includes a Start button to begin quiz 
 .Quiz Screen
-<img width="720" height="1600" alt="205176" src="https://github.com/user-attachments/assets/52b6e5b0-a3b4-4107-b0d2-8badcfd43b61" />
+
+<img width="720" height="1600" alt="205174" src="https://github.com/user-attachments/assets/baa9d9d1-4523-4345-b926-e4dd667f4324" />
+
+
 Displays one question at a time 
 Provides two answer buttons
 Hack(true)
@@ -24,6 +27,8 @@ Shows feedback after each answer
 Includes a Next button to move to the next question 
 .Score Screen
 Dispalys the final score 
+<img width="720" height="1600" alt="205176" src="https://github.com/user-attachments/assets/52b6e5b0-a3b4-4107-b0d2-8badcfd43b61" />
+
 Provides personalised feedback nased on performance
 Includes a review button
 .Review Screen
