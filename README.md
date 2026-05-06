@@ -1,18 +1,20 @@
-<img width="720" height="1600" alt="205172" src="https://github.com/user-attachments/assets/2bec6bbb-5d88-4fdc-9379-67cc04b45634" />
-<img width="720" height="1600" alt="205174" src="https://github.com/user-attachments/assets/a09568d0-558f-4a64-a43b-8db3eec16212" />
-<img width="720" height="1600" alt="205176" src="https://github.com/user-attachments/assets/52b6e5b0-a3b4-4107-b0d2-8badcfd43b61" />
+
+
+
 # LifeHackApp
 Introduction:
 this projects is a native androud application deveoped using kotlin in Android stuido. The purpose of the app is to help users distinguish betweeen real life hacks and common urban myths. The app presents flashcard-style question and allow users to answer whether a statement is true or false.
 
-Applicattion Overview:
+aplicattion Overview:
 The application is called "Life Hack or Myth".It is designed as a quiz-based learning tool.Users interact with the appby selecting answers and recieve imidiate feedback.At the end of the quiz, a totalscore i displayed along with personalosed feedback 
 
 Features:
 .Welcome Screen
+<img width="720" height="1600" alt="205172" src="https://github.com/user-attachments/assets/2bec6bbb-5d88-4fdc-9379-67cc04b45634" />
 displays a welcome message and brief description 
 includes a Start button to begin quiz 
 .Quiz Screen
+<img width="720" height="1600" alt="205176" src="https://github.com/user-attachments/assets/52b6e5b0-a3b4-4107-b0d2-8badcfd43b61" />
 Displays one question at a time 
 Provides two answer buttons
 Hack(true)
